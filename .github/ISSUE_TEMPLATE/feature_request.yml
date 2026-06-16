@@ -1,0 +1,20 @@
+name: 💡 Feature request
+description: Suggest an idea or improvement for Woosh
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's the problem or need?
+      description: What are you trying to do that's hard or impossible today?
+      placeholder: I can never find which friends are nearby right now…
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like instead?
+      placeholder: A "nearby now" list at the top of the map.
+    validations:
+      required: true

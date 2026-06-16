@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📖 Read me first
+    url: https://github.com/viveco-bv/woosh-feedback#before-you-post
+    about: Search existing issues and avoid posting sensitive info before opening a new report.
